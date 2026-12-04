@@ -3,7 +3,7 @@ import React from 'react'
 const App = () => {
 
   const btnClicked = () => {
-    log
+    console.log('Click the button')
   }
   return (
     <>

@@ -9,7 +9,7 @@ const App = () => {
     <>
       <div>
         <h1>Hello Guys</h1>
-        <button>Change User</button>
+        <button onClick={btnClicked}>Change User</button>
       </div>      
     </>
   )
